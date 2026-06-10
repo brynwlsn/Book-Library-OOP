@@ -25,6 +25,11 @@ This system leverages a combination of 8 architectural design patterns to ensure
 * **Observer (`NotificationService` & `Member`)**: Implements an asynchronous, event-driven subscription broadcast. The `NotificationService` acts as a *Subject* that automatically fires alerts to all registered `Member` (*Observer*) objects on the console the exact moment a borrowed book is successfully returned.
 
 ---
+# Running the Application
+Execution via Terminal
+Clone this repository to your local directory:
+
+---
 
 ## 🗂️ Project Directory Structure
 
@@ -54,11 +59,6 @@ src/
 └── strategy/
     ├── SearchStrategy.java
     └── SearchByType.java
-
-# Running the Application
-Execution via Terminal
-Clone this repository to your local directory:
-
 1. git clone https://github.com/brynwlsn/BookLibraryOOP.git
 2. compile all the java file
 3. run the main.java
